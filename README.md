@@ -1,6 +1,6 @@
 # Small-Network-VLAN-OSPF-Lab-4
 A small enterprise network built with Cisco Packet Tracer, featuring VLAN segmentation, Multilayer Switching, Wireless Distribution System, and OSPF dynamic routing.
-# Small Network VLAN & OSPF Lab
+# Small Network VLAN & OSPF Lab-4
 
 ## Project Overview
 
@@ -18,8 +18,6 @@ The network consists of the following devices:
 - 4 Desktop PCs
 - 2 Wireless Laptops
 
-![Network Topology](network-topology.png)
-
 ## Technologies & Configurations
 
 The following networking technologies and configurations were implemented:
@@ -30,9 +28,43 @@ The following networking technologies and configurations were implemented:
 - **Point-to-Point Link:** Configured a dedicated point-to-point connection between the Router and the Multilayer Switch using a private IPv4 /30 subnet.
 - **OSPF Routing:** Configured OSPF dynamic routing between the Router and the Multilayer Switch to enable route exchange.
 
+## Project Development
+
+This section documents the main stages of building and configuring the network.
+
+### Initial Network Setup
+
+The initial network design before configuration.
+
+![Initial Network Setup](images/initial-network-setup.png)
+
+### VLAN Configuration
+
+Created VLAN 10 and VLAN 20 and assigned the appropriate access ports on the Multilayer Switch.
+
+![VLAN Configuration](images/vlan-configuration.png)
+
+### IP Address Configuration
+
+Configured IPv4 addresses on the end devices.
+
+![IP Address Configuration](images/ip-configuration.png)
+
+### OSPF Configuration
+
+Configured OSPF dynamic routing between the Router and the Multilayer Switch.
+
+![OSPF Configuration](images/ospf-configuration.png)
+
 ## Testing & Verification
 
-After completing the configurations, connectivity and routing tests were performed to verify the network implementation.
+Connectivity and routing tests were performed after completing the configurations to verify the network implementation.
+
+### Ping Connectivity Tests
+
+Ping tests were used to verify communication between network devices.
+
+![Ping Connectivity Tests](images/ping-tests.png)
 
 **All performed tests were successful**, confirming that the network connectivity and routing configurations were functioning as expected.
 
@@ -54,7 +86,13 @@ This lab was designed to strengthen practical networking skills through:
 ## Project Files
 
 - `Small-Network-VLAN-OSPF-Lab.pkt` – Cisco Packet Tracer project file.
-- `network-topology.png` – Network topology diagram.
+- `network-topology.png` – Final network topology diagram.
+
+## Final Network Topology
+
+The completed network after configuration and successful verification.
+
+![Final Network Topology](network-topology.png)
 
 ---
 
@@ -62,4 +100,5 @@ This lab was designed to strengthen practical networking skills through:
 
 **Field:** Computer Networks & Network Engineering
 
+**Project Type:** Practical Networking Lab
 **Project Type:** Practical Networking Lab
