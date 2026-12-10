@@ -101,4 +101,12 @@ The completed network after configuration and successful verification.
 **Field:** Computer Networks & Network Engineering
 
 **Project Type:** Practical Networking Lab
+
+---
+
+**Author:** Bashar Shaat
+
+**Field:** Computer Networks & Network Engineering
+
+**Project Type:** Practical Networking Lab
 **Project Type:** Practical Networking Lab
