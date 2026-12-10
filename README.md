@@ -36,19 +36,19 @@ This section documents the main stages of building and configuring the network.
 
 The initial network design before configuration.
 
-![Initial Network Setup](images/initial-network-setup.png)
+![Initial Network Setup](initial-network-setup.png)
 
 ### VLAN Configuration
 
 Created VLAN 10 and VLAN 20 and assigned the appropriate access ports on the Multilayer Switch.
 
-![VLAN Configuration](images/vlan-configuration.png)
+![VLAN Configuration](vlan-configuration.png)
 
 ### IP Address Configuration
 
 Configured IPv4 addresses on the end devices.
 
-![IP Address Configuration](images/ip-configuration.png)
+![IP Address Configuration](ip-configuration.png)
 
 ### OSPF Configuration
 
